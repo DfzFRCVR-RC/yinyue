@@ -1,1 +1,40 @@
-插件总目录，在该目录下，除该文件以外的任何文件都为插件
+{
+  "format": 1,
+  "updatedAt": "2026-12-31",
+  "plugins": [
+    {
+      "id": "com.miaowu.wyy.download",
+      "name": "网易云下载补丁",
+      "version": "1314521",
+      "kind": "sandbox",
+      "author": "洛洛",
+      "description": "仅支持网易云：网易云的歌曲无法下载时，自动从 wyy.miaowu.us.ci 获取下载",
+      "platforms": ["desktop", "android"],
+      "apiVersion": "1.11",
+      "permissions": ["network", "downloadSource"],
+      "source": "https://github.com/DfzFRCVR-RC/yinyue/tree/main/Melodia",
+      "download": {
+        "url": "https://raw.githubusercontent.com/DfzFRCVR-RC/yinyue/main/Melodia/wyydownloadBD.melodiaplugin",
+        "sha256": "03168c2de3b20e0aa9cb99985ac7a98012ef0cb3cca815c3139c2d089316ba82",
+        "size": 2839
+      }
+    },
+    {
+      "id": "com.melodia.listentime",
+      "name": "ListenBrainz 记录",
+      "version": "1.5.0",
+      "kind": "sandbox",
+      "author": "lingmiaowu",
+      "description": "只支持在线记录，不支持离线记录",
+      "platforms": ["desktop", "android"],
+      "apiVersion": "1.4",
+      "permissions": ["network", "playback.read", "storage", "ui.openUrl", "ui.notify", "netease.read"],
+      "source": "https://github.com/DfzFRCVR-RC/yinyue/tree/main/Melodia",
+      "download": {
+        "url": "https://raw.githubusercontent.com/DfzFRCVR-RC/yinyue/main/Melodia/ListenBrainz.melodiaplugin",
+        "sha256": "1ac4cab30332a01a2a2b6f8dd7c3b87855a122dce0ec8567fde62bf72635e699",
+        "size": 12865
+      }
+    }
+  ]
+}
